@@ -25,5 +25,7 @@
 * 技术交流：请在该仓库的 [dissussions](https://github.com/Chanzi-keji/chanzi/discussions) 板块参与或发起讨论。
 * 产品文档：GitHub上提供了详细的文档，可在 [wiki](https://github.com/Chanzi-keji/chanzi/wiki) 版本阅读。
 * 微信公众号：chanzisast
+
+
 ![writeqrcode2](https://github.com/user-attachments/assets/4eeb5046-209c-4ee8-8cbf-682e48442250)
 
