@@ -26,6 +26,6 @@
 * 产品文档：GitHub上提供了详细的文档，可在 [wiki](https://github.com/Chanzi-keji/chanzi/wiki) 版本阅读。
 * 微信公众号：chanzisast
 
-![image](https://github.com/user-attachments/assets/3e95bd1a-9cf6-4d96-adf0-79fcd688ad30)
+  ![image](https://github.com/user-attachments/assets/3e95bd1a-9cf6-4d96-adf0-79fcd688ad30)
 
 
