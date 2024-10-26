@@ -48,12 +48,7 @@
 5. 下载地址：[github 下载](https://github.com/Chanzi-keji/chanzi/releases)。
 6. 备用地址：[云盘下载](https://share.weiyun.com/7n4mAIlW)。
 
-微信公众号：chanzisast。
-
-![image](https://github.com/user-attachments/assets/3e95bd1a-9cf6-4d96-adf0-79fcd688ad30)
-
-
-* 微信公众号：chanzisast
+微信公众号：chanzisast
 
   ![image](https://github.com/user-attachments/assets/3e95bd1a-9cf6-4d96-adf0-79fcd688ad30)
 
