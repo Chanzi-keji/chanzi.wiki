@@ -2,14 +2,14 @@
 
 **一、产品定位**
 
-“铲子”是一款极具实用性的 JAVA SAST（静态应用程序安全测试）工具。其目标是为安全工程师们提供一款集“**简单、好用、价格厚道**”于一体的代码安全扫描产品。
+“铲子”是一款极具实用性的 JAVA SAST（静态应用程序安全测试）工具。其目标是为安全工程师们提供一款“**简单、好用、价格厚道**”的代码安全扫描产品。
 
 官网：[www.chanzikeji.com](https://www.chanzikeji.com)。
 
 **二、功能介绍**
 
 #### （一）支持语言
-- Java，涵盖 Servlet&filter、spring、dubbo、thirft、jfinal、netty、mybatis、dropwizard、jdk 内置 httpserver、jsp，xml、yaml、properties 等丰富的语言类型。
+- Java，支持 Servlet&filter、spring、dubbo、thirft、jfinal、netty、mybatis、dropwizard、jdk 内置 httpserver、jsp，xml、yaml、properties 等技术栈。
 
 #### （二）采用技术
 - 运用污点分析技术。“铲子”能够将 java、xml（mybatis、dubbo）等统一构建数据流图，无需编译即可进行精准的污点分析。漏洞结果可在数据流窗口轻松阅读。
@@ -34,7 +34,7 @@
 **三、工具的安装使用**
 
 1. 下载安装：访问“铲子”官方网站，根据您的操作系统选择合适的安装包进行下载并安装。
-2. 配置环境：内置 java 运行环境，一键安装，无需复杂配置。
+2. 配置环境：一键安装，无需额外配置。
 3. 开始扫描：启动程序后，点击新建任务即可开启扫描之旅。
 4. 查看结果：在漏洞窗口查看扫描结果，可按需进行漏洞排序、筛选、标记等操作。
 5. 查看报告：在“任务”栏右键即可导出报告。
