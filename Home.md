@@ -9,7 +9,7 @@
 **二、功能介绍**
 
 #### （一）支持语言
-- Java，支持 Servlet&filter、spring、dubbo、thirft、jfinal、netty、mybatis、dropwizard、jdk 内置 httpserver、jsp，xml、yaml、properties 等技术栈。
+- Java，支持 Servlet&filter、spring、dubbo、thirft、jfinal、netty、struts2、cxf、mybatis、dropwizard、jdk 内置 httpserver、jsp，xml、yaml、properties 等技术栈。
 
 #### （二）采用技术
 - 运用污点分析技术。“铲子”能够将 java、xml（mybatis、dubbo）等统一构建数据流图，无需编译即可进行精准的污点分析。漏洞结果可在数据流窗口轻松阅读。铲子采用了更加轻量的污点分析，去掉了和安全漏洞不相关的分析，这样即便扫描大型的java项目也能更高效的完成。
