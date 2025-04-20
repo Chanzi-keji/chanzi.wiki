@@ -5,82 +5,79 @@
 * API服务支持采用nacos作为注册中心，用于在调用方动态获取铲子扫描节点的IP地址
 * API服务开放端口为12306
 ### 健康监测接口
-`
+```
 请求：http://127.0.0.1:12306/hi GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
-`
+```
 
-`
+```
 curl -X GET "http://127.0.0.1:12306/hi" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
-`
+```
 ### 任务列表接口
-`
+```
 请求：http://127.0.0.1:12306/task/list GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
-`
-`
+```
+```
 curl -X GET "http://127.0.0.1:12306/task/list" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
-`
+```
 
 ### 任务详情
-`
+```
 请求：http://127.0.0.1:12306/task/detail/330 GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
-`
+```
 
-`
+```
 curl -X GET "http://127.0.0.1:12306/task/detail/225" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
-`
+```
 
 ### 漏洞列表
-`
+```
 请求：http://127.0.0.1:12306/vuln/list/330 GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
-`
+```
 
-`
+```
 curl -X GET "http://127.0.0.1:12306/vuln/list/227" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
-`
+```
 ### 漏洞详情
-`
+```
 请求：http://127.0.0.1:12306/vuln/detail/330/1 GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
+```
 
-`
-`
+```
 curl -X GET "http://127.0.0.1:12306/vuln/detail/227/1" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
-`
+```
 
 ### 漏洞状态更新
-`
+```
 请求：http://127.0.0.1:12306/vuln/updateStatus/330 POST
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c], Content-Type=[application/json]}
 请求体：{"id":1,"status":"falsepositive"}
-
-`
-
-`
+```
+```
 curl -X POST "http://127.0.0.1:12306/vuln/updateStatus/215" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c" -H "Content-Type: application/json" -d '{"id":1,"status":"falsepositive"}'
-`
+```
 
 ### 删除任务
-`
+```
 请求：http://127.0.0.1:12306/task/delete/330 POST
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c], Content-Type=[application/json]}
 请求体：null
-
-`
-`
+```
+```
 curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c" -H "Content-Type: application/json"
-`
+```
 
 ### 创建扫描任务
-`
+```
 请求：http://127.0.0.1:12306/task/createGitTask POST
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c], Content-Type=[application/json]}
 请求体：{"taskName":"MCMS Task","gitUrl":"https://gitee.com/mingSoft/MCMS.git","branch":"master","gitAuthInfo":{"type":4,"token":"your-token-here","user":null,"password":null,"sshKeyPath":null}}
-`
-`
+```
+```
      curl -X POST "http://127.0.0.1:12306/task/createGitTask" \
      -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c" \
      -H "Content-Type: application/json" \
@@ -96,5 +93,4 @@ curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9
              "sshKeyPath": null
            }
          }'
-`
-
+```
