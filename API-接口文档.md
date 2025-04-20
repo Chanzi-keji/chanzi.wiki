@@ -9,7 +9,7 @@
 请求：http://127.0.0.1:12306/hi GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
 ```
-
+* 参数说明：无参数
 ```
 curl -X GET "http://127.0.0.1:12306/hi" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
 ```
@@ -18,15 +18,20 @@ curl -X GET "http://127.0.0.1:12306/hi" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-83
 请求：http://127.0.0.1:12306/task/list GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
 ```
+* 参数说明：无参数
+
 ```
 curl -X GET "http://127.0.0.1:12306/task/list" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
 ```
 
 ### 任务详情
+
 ```
 请求：http://127.0.0.1:12306/task/detail/330 GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
 ```
+* 参数说明：url里的参数为任务id
+
 
 ```
 curl -X GET "http://127.0.0.1:12306/task/detail/225" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
@@ -37,7 +42,7 @@ curl -X GET "http://127.0.0.1:12306/task/detail/225" -H "apitoken: 9de4fcc4-0b9f
 请求：http://127.0.0.1:12306/vuln/list/330 GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
 ```
-
+* 参数说明：url里的参数为任务id
 ```
 curl -X GET "http://127.0.0.1:12306/vuln/list/227" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
 ```
@@ -46,6 +51,7 @@ curl -X GET "http://127.0.0.1:12306/vuln/list/227" -H "apitoken: 9de4fcc4-0b9f-4
 请求：http://127.0.0.1:12306/vuln/detail/330/1 GET
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c]}
 ```
+* 参数说明：url里的参数为任务id、漏洞id
 
 ```
 curl -X GET "http://127.0.0.1:12306/vuln/detail/227/1" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c"
@@ -57,6 +63,7 @@ curl -X GET "http://127.0.0.1:12306/vuln/detail/227/1" -H "apitoken: 9de4fcc4-0b
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c], Content-Type=[application/json]}
 请求体：{"id":1,"status":"falsepositive"}
 ```
+* 参数说明：url里的参数为任务id，请求体里的参数包括漏洞id、目标状态，支持4种状态falsepositive, repeate, awaitingprocess, vuln ，分别为误报 重复 待审计 漏洞
 ```
 curl -X POST "http://127.0.0.1:12306/vuln/updateStatus/215" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c" -H "Content-Type: application/json" -d '{"id":1,"status":"falsepositive"}'
 ```
