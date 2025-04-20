@@ -74,6 +74,7 @@ curl -X POST "http://127.0.0.1:12306/vuln/updateStatus/215" -H "apitoken: 9de4fc
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c], Content-Type=[application/json]}
 请求体：null
 ```
+* 参数说明：url里的参数为任务id，方法为POST，但请求体里无内容
 ```
 curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c" -H "Content-Type: application/json"
 ```
@@ -84,6 +85,13 @@ curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9
 请求头：{apitoken=[9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c], Content-Type=[application/json]}
 请求体：{"taskName":"MCMS Task","gitUrl":"https://gitee.com/mingSoft/MCMS.git","branch":"master","gitAuthInfo":{"type":4,"token":"your-token-here","user":null,"password":null,"sshKeyPath":null}}
 ```
+* 参数说明：请求体里的参数分别为 任务名称、git、分支、git认证信息
+> * git认证支持4种方式，通过type参数区分，1. sshkey  2. token 3.user/pass 4.no auth
+> > * type参数设为1，表示sshkey认证，铲子自动从 ～/.ssh 目录读取sshkey
+> > * type参数设为2，表示token认证，需要设置 user、token 参数
+> > * type参数设为3, 表示password 认证，需要设置 user、password 参数
+> > * type参数设为4， 表示git仓库无需认证
+
 ```
      curl -X POST "http://127.0.0.1:12306/task/createGitTask" \
      -H "apitoken: 9de4fcc4-0b9f-4fd4-9ff0-831cc0bbec9c" \
