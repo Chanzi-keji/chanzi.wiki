@@ -1,9 +1,9 @@
-### API功能描述
+## API功能描述
 * API功能用于通过http 接口操作任务、漏洞
 * API功能的使用需要在配置里开启API服务，必须设置api token
 * API接口的调用需要设置http头apitoken，API使用需要在已登录状态调用
-* API服务支持采用nacos作为注册中心，用于在调用方动态获取铲子扫描节点的IP地址
 * API服务开放端口为12306
+## API接口描述
 ### 健康监测接口
 ```
 请求：http://127.0.0.1:12306/hi GET
@@ -87,7 +87,7 @@ curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9
 ```
 * 参数说明：请求体里的参数分别为 任务名称、git、分支、git认证信息
 > * git认证支持4种方式，通过type参数区分，1. sshkey  2. token 3.user/pass 4.no auth
-> > * type参数设为1，表示sshkey认证，铲子自动从 ～/.ssh 目录读取sshkey
+> > * type参数设为1，表示sshkey认证，铲子自动从 ～/.ssh 目录读取sshkey，sshKeyPath参数为以后预留，无需设置
 > > * type参数设为2，表示token认证，需要设置 user、token 参数
 > > * type参数设为3, 表示password 认证，需要设置 user、password 参数
 > > * type参数设为4， 表示git仓库无需认证
@@ -109,3 +109,10 @@ curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9
            }
          }'
 ```
+## API服务注册
+* API服务支持采用nacos作为注册中心，用于在调用方动态获取铲子扫描节点的IP地址
+* 使用场景：1、铲子扫描节点的IP不固定 2、希望对多个扫描节点进行统一调度
+* 使用方法：
+> * 需自行不是nacos服务器，单击部署即可，需开启nacos server的账号/密码认证
+> * 在铲子里开启nacos，设置nacos server的IP 端口 账号 密码，铲子会自动注册到注册中心
+> * 调用方从注册中心获取chanzisast服务的IP列表，然后进行按需调用
