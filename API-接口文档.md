@@ -1,4 +1,5 @@
 ## API功能描述
+* API功能需要升级到2025.3.0之后的版本
 * API功能用于通过http 接口操作任务、漏洞
 * API功能的使用需要在配置里开启API服务，必须设置api token
 * API接口的调用需要设置http头apitoken，API使用需要在已登录状态调用
