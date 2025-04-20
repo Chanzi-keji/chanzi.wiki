@@ -117,3 +117,5 @@ curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9
 > * 需自行不是nacos服务器，单击部署即可，需开启nacos server的账号/密码认证
 > * 在铲子里开启nacos，设置nacos server的IP 端口 账号 密码，铲子会自动注册到注册中心
 > * 调用方从注册中心获取chanzisast服务的IP列表，然后进行按需调用
+## 注意事项
+* 请勿使用接口文档示例中的 apitoken，apitoken的值自行设置为具备一定复杂度的字符串
