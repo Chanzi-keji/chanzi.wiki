@@ -114,7 +114,7 @@ curl -X POST "http://127.0.0.1:12306/task/delete/227" -H "apitoken: 9de4fcc4-0b9
 * API服务支持采用nacos作为注册中心，用于在调用方动态获取铲子扫描节点的IP地址
 * 使用场景：1、铲子扫描节点的IP不固定 2、希望对多个扫描节点进行统一调度
 * 使用方法：
-> * 需自行不是nacos服务器，单击部署即可，需开启nacos server的账号/密码认证
+> * 需自行部署nacos服务器，单击模式部署即可，需开启nacos server的账号/密码认证
 > * 在铲子里开启nacos，设置nacos server的IP 端口 账号 密码，铲子会自动注册到注册中心
 > * 调用方从注册中心获取chanzisast服务的IP列表，然后进行按需调用
 ## 注意事项
